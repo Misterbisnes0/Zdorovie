@@ -28,3 +28,17 @@
     "vite-plugin-singlefile": "2.3.0"
   }
 }
+{
+  "name": "ваш-проект",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc --build",          // для проекта на TypeScript
+    // или для JavaScript-фреймворков: "build": "webpack --mode production"
+    "start": "npm run build && node build/index.js" // пример: сначала сборка, потом запуск
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
